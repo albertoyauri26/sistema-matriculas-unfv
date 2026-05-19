@@ -1,0 +1,21 @@
+Sistema de Matrículas Universitarias – UNFV
+
+Proyecto académico desarrollado utilizando MySQL para la gestión de matrículas universitarias.
+
+Funcionalidades
+- Gestión de estudiantes
+- Gestión de docentes
+- Gestión de cursos
+- Registro de matrículas
+- Consultas SQL
+
+Tecnologías
+- SQL
+- phpMyAdmin
+
+Conceptos Aplicados
+- Modelamiento relacional
+- Normalización
+- Claves primarias y foráneas
+- JOINs
+- Consultas SQL
